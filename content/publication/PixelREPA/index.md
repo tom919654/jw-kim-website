@@ -16,10 +16,10 @@ doi: ''
 
 publishDate: '2026-03-17T00:00:00Z'
 
-publication_types: ['article']
+publication_types: ['paper-conference']
 
-publication: '*arXiv preprint arXiv:2603.14366*'
-publication_short: '*ECCV 2026*'
+publication: 'In *European Conference on Computer Vision (ECCV)*'
+publication_short: 'In *ECCV 2026*'
 
 abstract: ''
 
