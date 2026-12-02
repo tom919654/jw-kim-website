@@ -20,7 +20,7 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: M.S. student
+role: Ph.D. student
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
@@ -65,7 +65,7 @@ education:
     date_start: 2024-02-26
     date_end: 2026-02-27
     summary: |
-      Jiwook Kim is a master student of artificial intelligence @KAIST Computer Vision and Machine Learning Lab. His research interests include various inverse problems. His recent research topics are 3D inverse rendering and diffusion models.
+      Jiwook Kim completed an M.S. in artificial intelligence @KAIST Computer Vision and Machine Learning Lab. His research interests include various inverse problems. His recent research topics are 3D inverse rendering and diffusion models.
     # button:
     #   text: 'Read Thesis'
     #   url: 'https://example.com'
